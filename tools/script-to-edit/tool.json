@@ -1,0 +1,21 @@
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:transparent}
+.f{background:var(--color-background-secondary);border:1px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;font-family:var(--font-mono);font-size:13px;line-height:1.6}
+.fh{background:var(--color-background-tertiary);border-bottom:1px solid var(--color-border-tertiary);padding:8px 14px;display:flex;align-items:center;justify-content:space-between}
+.fn{font-family:var(--font-sans);font-size:0.83em;font-weight:500;color:var(--color-text-secondary);letter-spacing:.04em}
+.fp{font-family:var(--font-sans);font-size:0.75em;color:var(--color-text-tertiary)}
+.fc{padding:14px 16px;color:var(--color-text-primary);white-space:pre;overflow-x:auto}
+.k{color:#9b6fd4}.s{color:#4caf82}.n{color:#4d9de0}
+</style>
+<div class="f">
+<div class="fh"><span class="fn">tools/script-to-edit/tool.json</span><span class="fp">NEW</span></div>
+<div class="fc"><span class="k">{</span>
+  <span class="s">"id"</span>: <span class="n">"script-to-edit"</span>,
+  <span class="s">"label"</span>: <span class="n">"Premiere Tools_edit script to edit timeline"</span>,
+  <span class="s">"category"</span>: <span class="n">"edit"</span>,
+  <span class="s">"description"</span>: <span class="n">"Parse a client script into a fully cut timeline with markers and .srt captions"</span>,
+  <span class="s">"version"</span>: <span class="n">"1.0.0"</span>,
+  <span class="s">"entry"</span>: <span class="n">"tools/script-to-edit/script-to-edit.js"</span>
+<span class="k">}</span></div>
+</div>

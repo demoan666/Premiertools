@@ -1,0 +1,20 @@
+{
+  "tools": [
+    {
+      "id":          "hotswap",
+      "label":       "Premiere Tools_edit hotswap",
+      "category":    "edit",
+      "description": "Replace footage across a sequence, preserving all speed & time remap",
+      "version":     "1.0.0",
+      "entry":       "tools/hotswap/hotswap.js"
+    },
+    {
+      "id":          "script-to-edit",
+      "label":       "Premiere Tools_edit script to edit timeline",
+      "category":    "edit",
+      "description": "Parse a client script into a cut timeline with markers and .srt captions",
+      "version":     "1.0.0",
+      "entry":       "tools/script-to-edit/script-to-edit.js"
+    }
+  ]
+}

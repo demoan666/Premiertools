@@ -1,0 +1,8 @@
+{
+  "id": "template",
+  "label": "Premiere Tools_[category] [name]",
+  "category": "edit",
+  "description": "Short description of what this tool does",
+  "version": "1.0.0",
+  "entry": "tools/_template/template.js"
+}
